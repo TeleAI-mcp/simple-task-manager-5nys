@@ -1,2 +1,3 @@
-# simple-task-manager-5nys
-Automated issue comment bot repository
+# Simple Task Manager 5Nys
+
+Automated issue comment bot repository.
